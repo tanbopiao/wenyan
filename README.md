@@ -146,7 +146,7 @@ Support this project with your organization. Your logo will show up here with a 
 
 ---
 
-## 保存价值与利用方案（元枢体系收编备注）
+## 保存价值与利用方案（火斗云智AIOS收编备注）
 
 - **保存价值**：20.3k★ 的文言文编程语言，上游 2023-10 起停更；自造语言（语法、编译器、多目标后端 JS/Python/Ruby）的完整参照实现。
 - **利用方案**：官方编译器（@wenyanlang/cli v0.3.2）已落位适配器，冒烟通过（文言程序编译执行输出正常）；供 FireHD 元语言线参照语法设计与编译管线。
